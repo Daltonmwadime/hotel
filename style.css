@@ -1,0 +1,18 @@
+/* Hero Section Styling */
+.hero-section {
+    height: 90vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') center/cover;
+}
+
+/* Card Image Uniformity (Optional improvement) */
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Custom transitions or extra styles can go here */
+.btn-warning {
+    font-weight: bold;
+    text-transform: uppercase;
+}
